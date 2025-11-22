@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BIREkxvctzg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\RIPLEY\\RiderProjects\\pc27429u202120569.API\\pc27429u202120569.API\\pc27429u202120569.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\RIPLEY\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.5\\microsoft.aspnetcore.openapi.9.0.5.nupkg.sha512",
+    "C:\\Users\\RIPLEY\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
